@@ -35,6 +35,7 @@ Merhaba, ben Ömer 👋 Çankaya Üniversitesi Bilgisayar Mühendisliği mezunuy
 - [Şehirler arası mesafe grafı](https://github.com/OmerYurtalan/City-Graph-Construction)
 
 </details>
+
 ## Kullandığım teknolojiler
 
 <p align="center">
