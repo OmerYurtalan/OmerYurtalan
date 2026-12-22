@@ -5,9 +5,12 @@
 <a href="mailto:omryurtalan@gmail.com"><img src="https://img.shields.io/badge/E--posta-C4552D?style=for-the-badge" alt="E-posta"></a>
 </p>
 
-Merhaba, ben Ömer 👋 Çankaya Üniversitesi Bilgisayar Mühendisliği mezunuyum. **Aselsan** ve **Kuasoft**'ta yazılım stajı yaptım. Yukarıdaki karar ağacı, bitirme projem Rule and Munus'taki düşman yapay zekâsından esinlendi.
+<p align="center">
+Merhaba, ben Ömer 👋 Çankaya Üniversitesi Bilgisayar Mühendisliği mezunuyum. <b>Aselsan</b> ve <b>Kuasoft</b>'ta yazılım stajı yaptım.<br>
+Yukarıdaki karar ağacı, bitirme projem Rule and Munus'taki düşman yapay zekâsından esinlendi.
+</p>
 
-## Projelerim
+<img src="assets/baslik-projeler.svg" width="100%" alt="Projelerim">
 
 <p align="center">
 <a href="https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Rule-and-Munus-AI-Based-Game-Development-Project"><img src="assets/rule-and-munus.svg" width="49%" alt="Rule and Munus: karar ağacı yapay zekâlı strateji oyunu"></a>
@@ -36,10 +39,14 @@ Merhaba, ben Ömer 👋 Çankaya Üniversitesi Bilgisayar Mühendisliği mezunuy
 
 </details>
 
-## Kullandığım teknolojiler
+<br>
+
+<img src="assets/baslik-teknolojiler.svg" width="100%" alt="Kullandığım teknolojiler">
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=cs,python,cpp,c,java,js,html,css&theme=dark" alt="cs, python, cpp, c, java, js, html, css">
 <br>
 <img src="https://skillicons.dev/icons?i=dotnet,mysql,unity,git,github,visualstudio&theme=dark" alt="dotnet, mysql, unity, git, github, visualstudio">
 </p>
+
+<img src="assets/alt.svg" width="100%" alt="Uğradığın için teşekkürler">
