@@ -13,6 +13,7 @@ Yukarıdaki karar ağacı, bitirme projem Rule and Munus'taki düşman yapay zek
 <img src="assets/baslik-projeler.svg" width="100%" alt="Projelerim">
 
 <p align="center">
+<a href="https://github.com/OmerYurtalan/bekci"><img src="assets/bekci.svg" width="98.5%" alt="Bekçi: sorun görünce görevliyi çağıran güvenlik kamerası asistanı"></a>
 <a href="https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Rule-and-Munus-AI-Based-Game-Development-Project"><img src="assets/rule-and-munus.svg" width="49%" alt="Rule and Munus: karar ağacı yapay zekâlı strateji oyunu"></a>
 <a href="https://github.com/OmerYurtalan/oda-rezervasyon-sistemi"><img src="assets/oda-rezervasyon.svg" width="49%" alt="Oda Rezervasyon Sistemi: ASP.NET Core web uygulaması"></a>
 <a href="https://github.com/batuhanozzer/LLM"><img src="assets/turkce-c-asistani.svg" width="49%" alt="Türkçe C Asistanı: ince ayarlı dil modeli"></a>
